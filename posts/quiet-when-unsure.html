@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A checker that stays quiet when it isn't sure will let real errors through — Noor Abid</title>
+<meta name="description" content="Five planted mistakes. It caught two and declined on three.">
+<link rel="stylesheet" href="../style.css"><link rel="icon" href="../icon.png">
+</head><body><div class="wrap"><article>
+
+<a class="back" href="../">&larr; Noor Abid</a>
+
+<h2>A checker that stays quiet when it isn't sure will let real errors through</h2>
+<p class="d">28 December 2026</p>
+
+<p>I gave my figure-checker five planted mistakes to see which ones it would call.</p>
+
+<p>It caught the two written with symbols:</p>
+
+<pre><code>WRONG     percentage base error  line 1
+            from 80 to 100, an increase of 20%
+            stated    20%
+            correct   25% increase
+            why       worked out from the new figure, not the
+                      starting one
+          arithmetic drift  line 2
+            12 + 9 + 4 = 24
+            stated    24
+            correct   25</code></pre>
+
+<p>It declined on all three written as sentences. "50, 49 and 49, for a total of 150."
+"12 ms, 18 ms and 24 ms, a mean of 20." "1,200 and 800, so 1,900 in total." It did not get
+them wrong. It said <em>not checked</em> and moved on.</p>
+
+<p>That is the threshold doing its job. An earlier version of this thing called 16 real
+papers fabricated, so the bar is set high on purpose: a miss leaves you where you started,
+a false accusation makes you distrust something true.</p>
+
+<p>But sentences are how people actually write reports. Nobody writes
+<code>12 + 9 + 4 = 24</code> in a document meant for a client. They write "we shipped
+twelve, nine and four features over the quarter, twenty-four in all" — and that is exactly
+the shape the checker walks past.</p>
+
+<p>I searched 28,540 real documents for the phrasings that could trigger that check. Fourteen
+paragraphs matched. It fired on one of them, which was mine. So the evidence says it
+declines readily. It does not say it is right whenever it accuses, because it has barely
+ever accused.</p>
+
+<p>Which leaves a real design question I haven't settled. Would you rather a checker stayed
+quiet when it wasn't sure, or guessed and marked the guess as a guess?</p>
+
+<p>Quiet is honest and useless some of the time. Guessing is useful and occasionally wrong
+in the worst available direction. I keep changing my mind.</p>
+
+</article></div></body></html>

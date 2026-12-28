@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>12 of 13 citations were real — Noor Abid</title>
+<meta name="description" content="The one that wasn't looked exactly like the others.">
+<link rel="stylesheet" href="../style.css"><link rel="icon" href="../icon.png">
+</head><body><div class="wrap"><article>
+
+<a class="back" href="../">&larr; Noor Abid</a>
+
+<h2>12 of 13 citations were real</h2>
+<p class="d">25 December 2026</p>
+
+<p>I wrote three research reports with AI and never checked them. Months later I needed
+test documents for a citation checker I was building, and those three were sitting there,
+so I used them.</p>
+
+<p>Twelve references were real papers. One was not.</p>
+
+<p>Osei, K. A. (2019). A journal that exists. A volume that exists. Plausible authors, a
+title that fits the sentence it was attached to, correct formatting. Nothing about it read
+as wrong.</p>
+
+<p>What gave it away was arithmetic. Volume 8 of that journal runs pages 1 to 379 with no
+gaps, and pages 44 to 61 — the range the citation claimed — belong to two other articles:
+one by Niipare at 25 to 52, one by Kuyokwa and others at 53 to 68. There was no room for
+it. Crossref has no paper with that title and that author.</p>
+
+<p>Here is what the checker prints:</p>
+
+<pre><code>WRONG     fabricated citation  line 84
+            Osei, K. A. (2019). Secondary employment and occupational
+            stress among basic school teachers in Ghana.
+            stated    pages 44-61 of African Journal of Teacher
+                      Education, volume 8
+            correct   "Preparing Namibian Student Teachers ...",
+                      Niipare, pages 25-52; "Prevalence of ...",
+                      Kuyokwa and others, pages 53-68
+            why       those pages belong to other articles, and
+                      Crossref has no paper with this title and author</code></pre>
+
+<p>I had read that report. I would have sent it to someone.</p>
+
+<p>The uncomfortable part isn't that AI invented a source. Everyone knows it does that.
+It's that one invented source in thirteen is far more dangerous than thirteen in thirteen.
+A document where everything is wrong gets caught immediately. A document where one thing is
+wrong earns your trust with the other twelve and then spends it.</p>
+
+<p>92% accuracy is indistinguishable from 100% unless you check every single one.</p>
+
+<p>If you want to check your own: start with page ranges. A journal volume has a fixed
+number of pages and a fixed set of articles in them, so an invented article tends to land
+on pages that already belong to something real. Then DOIs — paste it into doi.org and see
+whether it resolves to the paper it claims to be. Both are faster than reading anything.</p>
+
+<p>When did you last check a citation an AI gave you?</p>
+
+</article></div></body></html>

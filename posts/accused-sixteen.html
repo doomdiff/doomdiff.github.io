@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I nearly accused 16 real papers of being fabricated — Noor Abid</title>
+<meta name="description" content="Catching fakes is the easy half. Not convicting real work is the hard one.">
+<link rel="stylesheet" href="../style.css"><link rel="icon" href="../icon.png">
+</head><body><div class="wrap"><article>
+
+<a class="back" href="../">&larr; Noor Abid</a>
+
+<h2>I nearly accused 16 real papers of being fabricated</h2>
+<p class="d">26 December 2026</p>
+
+<p>Building a checker for invented citations, the easy half is catching fakes. The hard
+half is not convicting real work.</p>
+
+<p>My first page-range check — the same idea that caught the invented citation in my own
+report — went through 58 genuine letters in <em>World Psychiatry</em> and called 16 of them
+fabricated. Letters are short. They share pages. The arithmetic that convicts an invented
+article convicts a real letter just as confidently.</p>
+
+<p>The title matcher was worse in a quieter way. At a 0.85 similarity threshold it failed
+8 of 32 real papers. The famous "Planetary boundaries" paper, cited with its subtitle
+dropped — which is how a good deal of the literature cites it — scored 0.44 against its own
+title. One line of code away from calling a landmark paper fake.</p>
+
+<p>Both of those were caught in testing, not in production, and only because I went looking
+for them. The natural thing to test is whether a checker catches what it should. It takes
+deliberate effort to hide 1,220 real articles in front of it and count how many it accuses.</p>
+
+<p>A false accusation is worse than a miss, and the asymmetry isn't close. A miss leaves
+you exactly where you started — you had an unverified document, you still have one. An
+accusation makes you distrust something true, and it spends your trust in the tool at the
+same time. Nobody reads the flags from a checker that cried wolf once.</p>
+
+<p>So the thing now has three answers rather than two: <em>wrong</em>, <em>not checked</em>,
+and <em>clean</em>. The middle one is a real answer, not a failure. Most of what it sees
+lands there, and I would rather that than the alternative.</p>
+
+<p>Where it ended up: 1,220 real articles hidden in front of it, none accused. 993 of 1,002
+invented references proven fake.</p>
+
+<p>If you've built anything that flags content — spam, fraud, plagiarism, anything — where
+did you put that line, and what did it cost you to find out?</p>
+
+</article></div></body></html>
