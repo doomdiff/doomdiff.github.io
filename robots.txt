@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://doomdiff.github.io/sitemap.xml
