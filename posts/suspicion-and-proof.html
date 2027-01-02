@@ -13,9 +13,9 @@
 
 <p>While testing a citation checker I ran it against Yann LeCun's "Deep learning" — one of
 the most cited papers in machine learning, a paper the lookup service definitely holds.
-The search came back empty.</p>
+The search returned results. None of them were the paper — the closest it offered was a different work, "Learning Deep Learning".</p>
 
-<p>The paper exists. The service has it. The query just didn't find it.</p>
+<p>The paper exists. The service holds it. The query just didn't return it.</p>
 
 <p>That is the whole problem with building a checker on failed lookups. Searches miss real
 things constantly: a subtitle dropped when someone cited it, an unusual character in an
@@ -44,11 +44,12 @@ has earned the right to accuse anybody.</p>
 <p>Alessandro Richard put it better than I had, in a comment on a post of mine: "I can't
 find it" is suspicion, "there is no room for it" is proof.</p>
 
-<p>So the checker now has three answers rather than two. <em>Wrong</em>, when something is
-provably impossible. <em>Not checked</em>, when a lookup failed or the evidence is only
-suggestive — and it says so, rather than going quiet, because silence reads as a pass.
-<em>Clean</em>, when it actually verified something. Most of what it sees lands in the
-middle, and I would rather that than the alternative.</p>
+<p>So the report separates what it can prove from what it merely failed to establish.
+<em>Wrong</em>, when something is provably impossible. <em>Lookup failed</em>, when the
+service could not be reached or answered unusably. <em>Not found</em>, when the service
+answered and had no record. <em>Clean</em>, when it actually verified something. The
+middle two look similar and mean different things, and neither of them accuses anybody —
+but it prints them rather than going quiet, because silence reads as a pass.</p>
 
 <p>The honest part, which matters more than the neat lesson: proof has its own failure
 domain. My first version of that page-range check read 58 real letters in
