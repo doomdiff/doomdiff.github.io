@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>"I can't find it" is suspicion. "There is no room for it" is proof. — Noor Abid</title>
+<meta name="description" content="A failed lookup is not evidence. The difference decides whether a checker accuses real work.">
+<link rel="stylesheet" href="../style.css"><link rel="icon" href="../icon.png">
+</head><body><div class="wrap"><article>
+
+<a class="back" href="../">&larr; Noor Abid</a>
+
+<h2>"I can't find it" is suspicion. "There is no room for it" is proof.</h2>
+<p class="d">2 January 2027</p>
+
+<p>While testing a citation checker I ran it against Yann LeCun's "Deep learning" — one of
+the most cited papers in machine learning, a paper the lookup service definitely holds.
+The search came back empty.</p>
+
+<p>The paper exists. The service has it. The query just didn't find it.</p>
+
+<p>That is the whole problem with building a checker on failed lookups. Searches miss real
+things constantly: a subtitle dropped when someone cited it, an unusual character in an
+author's name, a gap in an index, a service having a bad minute. If your rule is "I
+couldn't find it, so it isn't real", you will call genuine work fabricated, and you will do
+it with total confidence, because the output of a failed search looks identical whether the
+thing exists or not.</p>
+
+<p>Now compare that to the invented citation I actually caught, in a report I had written
+with AI and never checked.</p>
+
+<pre><code>Osei, K. A. (2019)
+  stated    pages 44-61 of volume 8
+  volume 8  runs pages 1 to 379, no gaps
+  pages 25-52   belong to another article
+  pages 53-68   belong to another article
+  pages 44-61   no room to exist</code></pre>
+
+<p>I did not fail to find that paper. I proved there was no space in the volume for it to
+be. Those are not the same finding and they should never produce the same verdict.</p>
+
+<p>One is absence of evidence. The other is evidence of absence. When you are writing the
+code they feel identical — both arrive as "this didn't check out" — and only one of them
+has earned the right to accuse anybody.</p>
+
+<p>Alessandro Richard put it better than I had, in a comment on a post of mine: "I can't
+find it" is suspicion, "there is no room for it" is proof.</p>
+
+<p>So the checker now has three answers rather than two. <em>Wrong</em>, when something is
+provably impossible. <em>Not checked</em>, when a lookup failed or the evidence is only
+suggestive — and it says so, rather than going quiet, because silence reads as a pass.
+<em>Clean</em>, when it actually verified something. Most of what it sees lands in the
+middle, and I would rather that than the alternative.</p>
+
+<p>The honest part, which matters more than the neat lesson: proof has its own failure
+domain. My first version of that page-range check read 58 real letters in
+<em>World Psychiatry</em> and called 16 of them fabricated. Letters are short and share
+pages, so the arithmetic that convicts an invented article convicts a real letter with
+exactly the same confidence. The method that gave me proof in one domain gave me sixteen
+false accusations in another.</p>
+
+<p>Which means the rule isn't "use proof instead of search". It's narrower and more
+annoying than that: know which of the two you are holding, never let the weaker one reach a
+verdict, and find out where the stronger one breaks before it breaks on somebody's real
+work.</p>
+
+<p>If you have built anything that flags content — spam, fraud, plagiarism, anything —
+which of your signals is suspicion wearing the costume of proof?</p>
+
+</article></div></body></html>
